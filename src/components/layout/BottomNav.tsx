@@ -14,7 +14,7 @@ export default function BottomNav({ userId }: Props) {
   const navLinks = [
     { icon: Home, href: "/", label: "Home" },
     { icon: Search, href: "/explore", label: "Explore" },
-    { icon: Bell, href: "/notifications", label: "Notifications" },
+    { icon: Bell, href: "/", label: "Notifications" },
     { 
       icon: User, 
       href: `/profile/${userId}`, // Dynamically use the User ID

@@ -20,12 +20,12 @@ const sidebarLinks = [
   },
   {
     icon: Bell,
-    route: "/notifications",
+    route: "/",
     label: "Notifications",
   },
   {
     icon: Mail,
-    route: "/messages",
+    route: "/",
     label: "Messages",
   },
   {
@@ -35,7 +35,7 @@ const sidebarLinks = [
   },
   {
     icon: Settings,
-    route: "/settings",
+    route: "/",
     label: "Settings",
   },
 ];
